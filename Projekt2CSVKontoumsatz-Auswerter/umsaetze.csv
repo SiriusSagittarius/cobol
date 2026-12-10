@@ -1,0 +1,22 @@
+Datum;Empfaenger;Kategorie;Betrag
+01.11.2026;Muster GmbH Gehalt;Einkommen;2.850,00
+01.11.2026;Hausverwaltung Schmidt;Miete;-950,00
+02.11.2026;Stadtwerke;Nebenkosten;-85,00
+03.11.2026;REWE Markt;Lebensmittel;-45,90
+04.11.2026;Telekom;Telefon/Internet;-39,95
+05.11.2026;ARAL Tankstelle;Auto;-62,40
+06.11.2026;Netflix;Freizeit;-13,99
+07.11.2026;Lidl;Lebensmittel;-32,15
+08.11.2026;Amazon;Einkauf;-24,99
+10.11.2026;Kfz-Versicherung;Versicherung;-48,30
+11.11.2026;Fitnessstudio;Freizeit;-29,90
+12.11.2026;REWE Markt;Lebensmittel;-58,20
+14.11.2026;Familienkasse Kindergeld;Einkommen;255,00
+15.11.2026;Testbuchung;Sonstiges;abc
+16.11.2026;Amazon Rueckerstattung;Einkauf;24,99
+18.11.2026;Shell Tankstelle;Auto;-55,10
+20.11.2026;Restaurant Bella Italia;Freizeit;-42,50
+22.11.2026;Edeka;Lebensmittel;-67,35
+25.11.2026;Haftpflichtversicherung;Versicherung;-6,50
+28.11.2026;Sparplan ETF;Sparen;-200,00
+30.11.2026;Geldautomat;Bargeld;-100,00
